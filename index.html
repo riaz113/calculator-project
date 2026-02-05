@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="all">
+    <div class="calculator-body">
+        <div class="value" id="val"></div>
+        <hr class="horizontal">
+        <ul class="calculator-list">
+            <li onclick="clearData()" class="clear">AC</li>
+            <li onclick="append('( )')" class="color-1">( )</li>
+            <li onclick="append('%')" class="color-1">%</li>
+            <li onclick="append('/')" class="color-1">/</li>
+            <li onclick="append('7')" class="number">7</li>
+            <li onclick="append('8')" class="number">8</li>
+            <li onclick="append('9')" class="number">9</li>
+            <li onclick="append('*')" class="color-1">*</li>
+            <li onclick="append('4')" class="number">4</li>
+            <li onclick="append('5')" class="number">5</li>
+            <li onclick="append('6')" class="number">6</li>
+            <li onclick="append('-')" class="color-1">-</li>
+            <li onclick="append('1')" class="number">1</li>
+            <li onclick="append('2')" class="number">2</li>
+            <li onclick="append('3')" class="number">3</li>
+            <li onclick="append('+')" class="color-1">+</li>
+            <li onclick="append('0')" class="number">0</li>
+            <li onclick="append('.')" class="number">.</li>
+            <li onclick="delete_last()" class="number">x</li>
+            <li onclick="calculate()" class="color-2">=</li>
+        </ul>
+    </div>
+    <script src="./calculetor.js"></script>
+</body>
+
+</html>
